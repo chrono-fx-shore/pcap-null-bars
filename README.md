@@ -1,0 +1,1 @@
+Profiles exported PCAP CSV streams in constant memory and renders a minimal ASCII bar chart of per-column null density.
